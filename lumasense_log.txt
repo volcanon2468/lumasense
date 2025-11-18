@@ -1,0 +1,55 @@
+[2025-11-08 18:38:50.837] System initialized: Room profile: office
+[2025-11-08 18:38:50.837] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 18:38:50.938] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 18:38:51.340] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 18:38:55.154] State transition: LIGHT_ON -> VACANCY_TIMER (10s)
+[2025-11-08 18:38:55.858] State transition: VACANCY_TIMER -> LIGHT_ON (presence returned)
+[2025-11-08 18:39:28.895] State transition: LIGHT_ON -> VACANCY_TIMER (10s)
+[2025-11-08 18:39:39.838] State transition: VACANCY_TIMER -> IDLE (light off)
+[2025-11-08 18:40:52.948] System initialized: Room profile: office
+[2025-11-08 18:40:52.949] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 18:40:53.050] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 18:40:53.453] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:00:00.071] Scene changed: evening
+[2025-11-08 19:10:55.113] System initialized: Room profile: office
+[2025-11-08 19:10:55.115] Scene changed: evening
+[2025-11-08 19:10:55.116] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:10:55.218] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:10:55.319] State transition: PRESENCE_CONFIRMED -> IDLE (sufficient light)
+[2025-11-08 19:10:58.134] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:10:58.235] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:10:58.336] State transition: PRESENCE_CONFIRMED -> IDLE (sufficient light)
+[2025-11-08 19:13:57.230] System initialized: Room profile: office
+[2025-11-08 19:13:57.232] Scene changed: evening
+[2025-11-08 19:13:57.232] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:13:57.333] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:13:57.736] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:14:06.777] State transition: LIGHT_ON -> MANUAL_OVERRIDE
+[2025-11-08 19:14:07.281] State transition: MANUAL_OVERRIDE -> IDLE (override cleared)
+[2025-11-08 19:15:29.423] System initialized: Room profile: office
+[2025-11-08 19:15:29.424] Scene changed: evening
+[2025-11-08 19:15:29.425] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:15:29.526] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:15:29.928] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:15:49.516] State transition: LIGHT_ON -> VACANCY_TIMER (15s)
+[2025-11-08 19:16:05.489] State transition: VACANCY_TIMER -> IDLE (light off)
+[2025-11-08 19:16:09.508] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:16:09.610] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:16:10.012] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:16:39.441] State transition: LIGHT_ON -> VACANCY_TIMER (15s)
+[2025-11-08 19:16:55.414] State transition: VACANCY_TIMER -> IDLE (light off)
+[2025-11-08 19:17:29.467] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:17:29.569] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:17:29.971] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:17:49.460] State transition: LIGHT_ON -> VACANCY_TIMER (15s)
+[2025-11-08 19:18:05.428] State transition: VACANCY_TIMER -> IDLE (light off)
+[2025-11-08 19:18:29.438] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:18:29.540] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:18:29.943] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:19:19.467] State transition: LIGHT_ON -> VACANCY_TIMER (15s)
+[2025-11-08 19:19:35.433] State transition: VACANCY_TIMER -> IDLE (light off)
+[2025-11-08 19:19:49.492] State transition: IDLE -> MOTION_DETECTED
+[2025-11-08 19:19:49.594] State transition: MOTION_DETECTED -> PRESENCE_CONFIRMED
+[2025-11-08 19:19:49.997] State transition: PRESENCE_CONFIRMED -> LIGHT_ON
+[2025-11-08 19:20:09.486] State transition: LIGHT_ON -> VACANCY_TIMER (15s)
+[2025-11-08 19:20:25.456] State transition: VACANCY_TIMER -> IDLE (light off)
